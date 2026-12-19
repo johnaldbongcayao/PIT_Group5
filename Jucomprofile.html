@@ -1,17 +1,391 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>My IT 112 Profile Website</title>
+
+    <style>
+        
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff0f5;
+    color: #573744;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #e75480, #ff9ebc);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #fff5f8;
+    font-size: 15px;
+}
+
+nav {
+    background: #c94070;
+    padding: 16px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffe0eb;
+    transform: translateY(-3px);
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+section {
+    background: #ffffff;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 18px;
+    border: 1px solid #ffd6e2;
+    box-shadow: 0 5px 20px rgba(231, 84, 128, 0.10);
+    transition: 0.3s;
+}
+
+section:hover {
+    box-shadow: 0 8px 25px rgba(231, 84, 128, 0.18);
+}
+
+h2 {
+    color: #d6336c;
+    font-size: 23px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ffc4d6;
+}
+
+h3 {
+    color: #c94070;
+    margin-bottom: 10px;
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ff9ebc;
+    padding: 4px;
+    margin-bottom: 15px;
+}
+
+.profile p {
+    margin: 6px 0;
+    color: #795665;
+}
+
+.problem {
+    background: #fff0f5;
+    border-left: 5px solid #e75480;
+    padding: 20px;
+    border-radius: 8px;
+    color: #704354;
+}
+
+pre {
+    background: #39232d;
+    color: #ffe1ed;
+    padding: 25px;
+    border-radius: 12px;
+    overflow-x: auto;
+    font-size: 13px;
+    line-height: 1.7;
+    border: 1px solid #704354;
+}
+
+code {
+    font-family: Consolas, monospace;
+}
+
+.output {
+    text-align: center;
+}
+
+.output img {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
+    border-radius: 12px;
+    border: 3px solid #ffb6cc;
+    box-shadow: 0 5px 15px rgba(231, 84, 128, 0.15);
+}
+
+.back-link {
+    display: inline-block;
+    background: linear-gradient(135deg, #e75480, #c94070);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    background: #ad2859;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(201, 64, 112, 0.25);
+}
+
+footer {
+    background: #c94070;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 40px 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        margin: 5px 8px;
+        font-size: 12px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    pre {
+        font-size: 11px;
+        padding: 15px;
+    }
+
+    .profile img {
+        width: 135px;
+        height: 135px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section {
+        padding: 16px;
+    }
+
+    .back-link {
+        padding: 10px 18px;
+    }
+}
+
+
+    </style>
 </head>
+
 <body>
-    <center>
-    <img src="jucom.avif" width="300" alt="brylle"
-    </center>
-    <h1>Brylle Nicole C. Jucom</h1>
-    <h2>19 years old</h2>
-    <h2>September 28,2007
-    <h2>Purok-4 San Vicente Alto Oroquieta City
+
+<header>
+    <h1>My IT 112 Profile Website</h1>
+    <p>Computer Programming 1 | Individual Project</p>
+</header>
+
+<nav>
+    <a href="#profile">Profile</a>
+    <a href="#problem">Situation Problem</a>
+    <a href="#source">C Source Code</a>
+    <a href="#output">Program Output</a>
+</nav>
+
+<div class="container">
+
+    <section class="profile" id="profile">
+        <h2>Student Profile</h2>
+
+        <img src="/Users/macbookpro/Downloads/brylle.jpg" alt="Student Profile Picture">
+
+        <h3>Brylle Nicole C. Jucom</h3>
+
+        <p><strong>Student ID:</strong> 2026307410</p>
+        <p><strong>Section:</strong> BSIT-1A</p>
+        <p><strong>Program:</strong> Bachelor of Science in Information Technology</p>
+    </section>
+
+    <!-- SITUATION PROBLEM -->
+    <section id="problem">
+        <h2>Assigned Situation Problem</h2>
+
+        <div class="problem">
+            A fitness instructor records the calories burned by
+            10 participants. Create a program that analyzes the
+            calories and counts how many participants burned
+            300 calories or above.
+        </div>
+
+    </section>
+
+    <section id="source">
+        <h2>C Source Code</h2>
+
+<pre><code>
+
+#include <stdio.h>
+
+int main() {
+
+    int calories[10];
+    int total = 0;
+    int highest = 0;
+    int lowest = 0;
+    int qualified = 0;
+    float average;
+
+    printf("====================================\n");
+    printf("       FITNESS CALORIE ANALYZER\n");
+    printf("====================================\n");
+
+    // Get calories from 10 participants
+    for (int i = 0; i < 10; i++) {
+
+        printf("Participant %d calories: ", i + 1);
+        scanf("%d", &calories[i]);
+
+        total = total + calories[i];
+
+        // Determine highest and lowest
+        if (i == 0) {
+            highest = calories[i];
+            lowest = calories[i];
+        }
+
+        if (calories[i] > highest) {
+            highest = calories[i];
+        }
+
+        if (calories[i] < lowest) {
+            lowest = calories[i];
+        }
+
+        // Check if participant burned 300 or more
+        if (calories[i] >= 300) {
+            qualified++;
+        }
+    }
+
+    // Calculate average
+    average = (float) total / 10;
+
+    // Display report
+    printf("\n====================================\n");
+    printf("          CALORIE REPORT\n");
+    printf("====================================\n");
+
+    printf("\nParticipant Calories:\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Participant %d: %d calories\n",
+               i + 1, calories[i]);
+    }
+
+    printf("\n------------------------------------\n");
+    printf("Total Calories Burned: %d\n", total);
+    printf("Average Calories: %.2f\n", average);
+    printf("Highest Calories: %d\n", highest);
+    printf("Lowest Calories: %d\n", lowest);
+    printf("Participants with 300+ calories: %d\n",
+           qualified);
+    printf("------------------------------------\n");
+
+    printf("\nThank you for using the program!\n");
+
+    return 0;
+}
+
+</code></pre>
+
+    </section>
+
+    <section class="output" id="output">
+        <h2>Program Output</h2>
+
+        <p>
+            Below is the screenshot of the actual execution
+            of my C program.
+        </p>
+
+        <img src="/Users/macbookpro/Downloads/jucom.jpg"
+             alt="Screenshot of the C program output">
+
+        <p style="text-align:center;">
+            <em>Actual program output screenshot</em>
+        </p>
+    </section>
+
+<footer>
+    <p>© 2026 Brylle Nicole C. Jucom</p>
+    <p>IT 112 - Computer Programming 1</p>
+</footer>
+
 </body>
 </html>

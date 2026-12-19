@@ -14,7 +14,6 @@ int main() {
     printf("       FITNESS CALORIE ANALYZER\n");
     printf("====================================\n");
 
-    // Get calories from 10 participants
     for (int i = 0; i < 10; i++) {
 
         printf("Participant %d calories: ", i + 1);
@@ -22,7 +21,6 @@ int main() {
 
         total = total + calories[i];
 
-        // Determine highest and lowest
         if (i == 0) {
             highest = calories[i];
             lowest = calories[i];
@@ -36,16 +34,13 @@ int main() {
             lowest = calories[i];
         }
 
-        // Check if participant burned 300 or more
         if (calories[i] >= 300) {
             qualified++;
         }
     }
 
-    // Calculate average
     average = (float) total / 10;
 
-    // Display report
     printf("\n====================================\n");
     printf("          CALORIE REPORT\n");
     printf("====================================\n");
