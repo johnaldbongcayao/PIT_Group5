@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile Website</title>
+
+    <style>
+
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #1e1035;
+    color: #f3e8ff;
+}
+
+ .back-home {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 20px;
+    padding: 12px 24px;
+
+    background: linear-gradient(135deg, #6d28d9, #9333ea);
+    color: #000000;
+
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+
+    border: 1px solid #a78bfa;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.back-home:hover {
+    background: #a78bfa;
+    color: #000000;
+    transform: translateY(-3px);
+}
+
+header {
+    background: linear-gradient(135deg, #2e1457, #7136a8, #a56de2);
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 4px solid #d8b4fe;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #ead7ff;
+    font-size: 16px;
+}
+
+nav {
+    background: #c4a1f5;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+}
+
+nav a {
+    color: #35145c;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+section {
+    background: #553078;
+    margin: 30px auto;
+    padding: 30px;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 18px;
+    border: 2px solid #b98ae8;
+    box-shadow: 0 5px 20px rgba(170, 120, 230, 0.2);
+}
+
+h2 {
+    color: #e9d5ff;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #c4a1f5;
+    padding-bottom: 10px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #d8b4fe;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px #a56de2;
+}
+
+.profile h3 {
+    color: #f3e8ff;
+    margin: 12px;
+}
+
+pre {
+    background: #21132f;
+    color: #e9d5ff;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #b98ae8;
+    overflow-x: auto;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+#output {
+    text-align: center;
+}
+
+#output img {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    margin: 20px auto;
+    border: 5px solid #d8b4fe;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(170, 120, 230, 0.3);
+}
+
+footer {
+    background: linear-gradient(135deg, #2e1457, #7136a8);
+    color: #ead7ff;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 3px solid #c4a1f5;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 13px;
+    }
+
+    section {
+        width: 92%;
+        padding: 20px;
+    }
+
+    pre {
+        font-size: 11px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Personal Profile</h1>
+    <p>IT112 - Computer Programming 1</p>
+</header>
+
+<nav>
+    <a href="#profile">Profile</a>
+    <a href="#problem">Problem</a>
+    <a href="#code">Source Code</a>
+    <a href="#output">Output</a>
+</nav>
+
+<section id="profile" class="profile">
+    <h2>Student Profile</h2>
+
+    <img src="gabule.jpg" alt="My Profile Picture">
+
+    <h3>Name: Silka Gabule</h3>
+    <h3>Student ID: 2026306697</h3>
+    <h3>Course: BSIT (Bachelor of Science in Information Technology)</h3>
+    <h3>Section: BSIT-1A</h3>
+</section>
+
+<section id="problem">
+    <h2>Assigned Situation Problem</h2>
+
+    <p>
+        A canteen records the quantities of food items sold
+        in 10 transactions. Create a program that analyzes
+        the quantities and counts how many transactions
+        sold 10 items or above.
+    </p>
+</section>
+
+<section id="code">
+    <h2>C Source Code</h2>
+
+    <pre>
+#include <stdio.h>
+
+int main() {
+
+    int quantity[10];
+    int count = 0;
+    int total = 0;
+    float average;
+
+    printf("CANTEEN SALES ANALYZER\n");
+    printf("======================\n");
+
+    for (int i = 0; i < 10; i++) {
+
+        printf("Enter quantity for transaction %d: ", i + 1);
+        scanf("%d", &quantity[i]);
+
+        total += quantity[i];
+
+        if (quantity[i] >= 10) {
+            count++;
+        }
+    }
+
+    average = total / 10.0;
+
+    printf("\n===== SALES SUMMARY =====\n");
+
+    printf("Recorded Quantities:\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Transaction %d: %d items\n",
+               i + 1, quantity[i]);
+    }
+
+    printf("\nTotal items sold: %d\n", total);
+    printf("Average quantity sold: %.2f\n", average);
+
+    printf("Transactions with 10 items or above: %d\n", count);
+    printf("Transactions below 10 items: %d\n", 10 - count);
+
+    return 0;
+}
+    </pre>
+</section>
+
+<section id="output">
+    <h2>Program Output</h2>
+
+    <p>Actual screenshot of my C program execution:</p>
+
+    <img src="/Users/macbookpro/Downloads/gabule.jpg"
+     alt ="Program Output Screenshot"
+     style="width:100%; max-width:700px; margin-top:15px;">
+
+</section>
+
+<footer>
+    <p>© 2026 My Profile Website | IT112</p>
+    <a href="index.html" class="back-home">← Back to Home</a>
+</footer>
+
+</body>
+</html>
+
