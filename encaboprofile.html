@@ -1,17 +1,376 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT112 - My Profile Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    background: #fff0f7;
+    color: #512743;
+}
+
+header {
+    background: #d95791;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f9b5d0;
+    box-shadow: 0 4px 15px rgba(217,87,145,0.2);
+}
+
+header h2 {
+    color: white;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffe0ef;
+    text-shadow: 0 0 10px white;
+}
+
+section {
+    padding: 70px 10%;
+}
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: linear-gradient(135deg, #fff0f7, #eadcff);
+}
+
+.home h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+    color: #873c69;
+}
+
+.home h1 span {
+    color: #d95791;
+}
+
+.home p {
+    color: #76536b;
+    line-height: 1.8;
+}
+
+.profile-img {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    border: 6px solid #e88bb7;
+    object-fit: cover;
+    box-shadow: 0 0 25px #e88bb7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: linear-gradient(45deg, #d95791, #a77bda);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(217,87,145,0.3);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px #e88bb7;
+}
+
+.section-title {
+    text-align: center;
+    color: #d95791;
+    font-size: 32px;
+    margin-bottom: 35px;
+    text-shadow: 1px 2px 5px #f5c1da;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    border: 2px solid #f5c1da;
+    box-shadow: 0 8px 20px rgba(199,104,153,0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(199,104,153,0.2);
+}
+
+.card h3 {
+    color: #b34c83;
+    margin-bottom: 18px;
+}
+
+.card p {
+    line-height: 1.8;
+    color: #76536b;
+}
+
+.info {
+    line-height: 2.2;
+}
+
+pre {
+    background: #35243b;
+    color: #ffc6e2;
+    padding: 25px;
+    border-radius: 15px;
+    overflow-x: auto;
+    line-height: 1.7;
+    font-size: 14px;
+    border: 2px solid #c58bcf;
+}
+
+.output {
+    background: #35243b;
+    color: #ffd9eb;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #d88fba;
+    line-height: 1.8;
+    overflow-x: auto;
+}
+
+.output h4 {
+    color: #ffadd2;
+    margin-bottom: 10px;
+}
+
+.output-img {
+    width: 100%;
+    max-width: 650px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    border: 3px solid #d95791;
+    box-shadow: 0 5px 20px #f5c1da;
+}
+
+footer {
+    background: #d95791;
+    text-align: center;
+    padding: 25px;
+    color: white;
+    border-top: 3px solid #f9b5d0;
+    line-height: 1.8;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 60px;
+    }
+
+    .home h1 {
+        font-size: 35px;
+    }
+}
+</style>
 </head>
+
 <body>
-    <center>
-    <img src="c:\Users\Administrator\Downloads\encabo.jpg" width="300">
- </center>
-    <h1>PRINCESS ANGEL R ENCABO</h1>
-    <H2>19 years old</H2>
-    <h2>January 7, 2007</h2>
-    <h2> purok 6 talic oroquita city</h2>
+
+<!-- HEADER -->
+<header>
+    <h2>IT112 PROFILE</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#problem">Problem</a>
+        <a href="#code">Source Code</a>
+        <a href="#output">Output</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+
+    <div>
+        <h1>Hello, I'm <span> princess angel R. Encabo
+        </span></h1>
+
+        <a href="#profile" class="btn">Explore My Website</a>
+    </div>
+
+    <div>
+        <img src="/Users/macbookpro/Downloads/encabo.jpg" alt="My Profile Picture"
+             class="profile-img">
+    </div>
+
+</section>
+
+<section id="profile">
+
+    <h2 class="section-title">Student Profile</h2>
+
+    <div class="card">
+        <h3>Personal Information</h3>
+
+        <div class="info">
+            <p><b>Full Name:</b> Princess angel R. Encabo</p>
+            <p><b>Student ID:</b> 2026307131</p>
+            <p><b>Course:</b> BS Information Technology</p>
+            <p><b>Subject:</b> IT 112 - Computer Programming 1</p>
+            <p><b>Section:</b> BSIT-1A</p>
+        </div>
+    </div>
+
+</section>
+
+<section id="problem">
+
+    <h2 class="section-title">Assigned Situation Problem</h2>
+
+    <div class="card">
+        <h3>Printing Shop Sales Monitoring</h3>
+
+        <p>
+            A printing shop records the sales from 10 transactions.
+            Create a program that analyzes the sales and counts
+            how many transactions reached ₱500 or above.
+        </p>
+
+        <br>
+    </div>
+
+</section>
+
+<section id="code">
+
+    <h2 class="section-title">C Source Code</h2>
+
+    <div class="card">
+        <h3>Printing Shop Sales Program</h3>
+
+<pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+
+    float sales[10];
+    float total = 0;
+    float average;
+    float highest, lowest;
+    int count = 0;
+
+    printf("PRINTING SHOP SALES MONITORING\n");
+
+    for(int i = 0; i &lt; 10; i++) {
+
+        printf("Transaction %d Sales: ", i + 1);
+        scanf("%f", &amp;sales[i]);
+
+        total += sales[i];
+
+        if(i == 0) {
+            highest = sales[i];
+            lowest = sales[i];
+        }
+
+        if(sales[i] &gt; highest) {
+            highest = sales[i];
+        }
+
+        if(sales[i] &lt; lowest) {
+            lowest = sales[i];
+        }
+
+        if(sales[i] &gt;= 500) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    average = total / 10;
+
+    printf("\n--- SALES RESULTS ---\n");
+
+    printf("Sales Transactions:\n");
+
+    for(int i = 0; i &lt; 10; i++) {
+        printf("Transaction %d: PHP %.2f\n",
+               i + 1, sales[i]);
+    }
+
+    printf("\nTotal Sales: PHP %.2f", total);
+    printf("\nAverage Sales: PHP %.2f", average);
+    printf("\nHighest Sales: PHP %.2f", highest);
+    printf("\nLowest Sales: PHP %.2f", lowest);
+
+    printf("\nTransactions with PHP 500 or above: %d",
+           count);
+
+    return 0;
+}
+</pre>
+
+    </div>
+
+</section>
+
+<section id="output">
+
+    <h2 class="section-title">Program Output</h2>
+
+
+        <img src="/Users/macbookpro/Downloads/encabo_ans.jpg"
+             alt="Program Output Screenshot"
+             class="output-img">
+
+    </div>
+
+</section>
+
+<footer>
+    <p>IT 112 - Computer Programming 1</p>
+    <p>Made with Love | © 2026</p>
+</footer>
+
 </body>
 </html>
