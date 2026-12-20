@@ -4,7 +4,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Group 5 | BSIT-1A</title>
 
 <style>
@@ -25,18 +24,22 @@ header {
     background: linear-gradient(135deg, #d95791, #8e63c7);
     color: white;
     text-align: center;
-    padding: 45px 20px;
+    padding: 55px 20px;
 }
 
 header h1 {
-    font-size: 40px;
-    margin-bottom: 10px;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 17px;
 }
 
 .container {
     width: 90%;
     max-width: 1100px;
-    margin: 40px auto;
+    margin: 45px auto;
 }
 
 h2 {
@@ -45,113 +48,84 @@ h2 {
     margin-bottom: 25px;
 }
 
-.subjects {
+.subjects,
+.members {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
     gap: 25px;
+    margin-bottom: 45px;
 }
 
 .card {
     background: white;
-    padding: 30px;
+    padding: 30px 22px;
     text-align: center;
     border-radius: 18px;
     border: 2px solid #f3bfd8;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.1);
-    transition: 0.3s;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
 }
 
 .card:hover {
-    transform: translateY(-7px);
+    transform: translateY(-8px);
     box-shadow: 0 10px 25px rgba(169,61,121,0.2);
 }
 
 .card h3 {
     color: #a83d79;
-    font-size: 25px;
-    margin-bottom: 12px;
+    font-size: 21px;
+    margin-bottom: 14px;
 }
 
 .card p {
-    margin-bottom: 22px;
     color: #76536b;
+    margin-bottom: 20px;
+    line-height: 1.5;
 }
 
 .btn {
     display: inline-block;
-    border: none;
-    cursor: pointer;
     background: linear-gradient(135deg, #d95791, #8e63c7);
     color: white;
-    text-decoration: none;
     padding: 13px 28px;
     border-radius: 30px;
     font-size: 14px;
     font-weight: bold;
+    text-decoration: none;
     transition: 0.3s;
 }
 
 .btn:hover {
-    transform: scale(1.05);
-    opacity: 0.85;
-}
-
-/* SUBJECT DISPLAY */
-
-#subject-display {
-    display: none;
-    margin-top: 45px;
-    background: white;
-    padding: 20px;
-    border-radius: 18px;
-    border: 2px solid #e9b5d2;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
-}
-
-.display-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    flex-wrap: wrap;
-    margin-bottom: 20px;
-}
-
-.display-header h2 {
-    margin: 0;
-}
-
-iframe {
-    width: 100%;
-    height: 900px;
-    border: 2px solid #f3bfd8;
-    border-radius: 12px;
-    background: white;
-}
-
-.back-btn {
     background: #873c69;
-    color: white;
-    padding: 11px 22px;
-    border: none;
-    border-radius: 25px;
-    cursor: pointer;
-    font-weight: bold;
+    transform: scale(1.05);
 }
 
-.back-btn:hover {
-    background: #c94070;
+.card a.profile-link {
+    display: inline-block;
+    text-decoration: none;
+    background: #f3d5e7;
+    color: #873c69;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card a.profile-link:hover {
+    background: #d95791;
+    color: white;
 }
 
 footer {
-    background: #c94070;
+    background: linear-gradient(135deg, #d95791, #8e63c7);
     color: white;
     text-align: center;
     padding: 25px;
     margin-top: 50px;
+    line-height: 1.8;
 }
 
-@media(max-width: 600px) {
+@media (max-width: 600px) {
     header h1 {
         font-size: 30px;
     }
@@ -160,8 +134,8 @@ footer {
         width: 94%;
     }
 
-    iframe {
-        height: 750px;
+    .card {
+        padding: 25px 15px;
     }
 }
 </style>
@@ -183,36 +157,62 @@ footer {
         <div class="card">
             <h3>IT 111</h3>
             <p>Computer Programming</p>
-            <button class="btn" onclick="showSubject('IT111.html', 'IT 111')">
+            <a class="btn" href="IT111.html">
                 OPEN IT 111
-            </button>
+            </a>
         </div>
 
         <div class="card">
             <h3>IT 112</h3>
             <p>Computer Programming 1</p>
-            <button class="btn" onclick="showSubject('IT112.html', 'IT 112')">
+            <a class="btn" href="IT112.html">
                 OPEN IT 112
-            </button>
+            </a>
         </div>
 
     </div>
 
-    <!-- DISPLAY HTML CONTENT -->
+</div>
 
-    <section id="subject-display">
+<div class="container">
 
-        <div class="display-header">
-            <h2 id="subject-title">SUBJECT</h2>
+    <h2>GROUP 5 MEMBERS</h2>
 
-            <button class="back-btn" onclick="closeSubject()">
-                ← BACK
-            </button>
+    <div class="members">
+
+        <div class="card">
+            <h3>1. Johnald M. Bongcayao</h3>
+            <p>Individual Profile Website</p>
+            <a class="profile-link" href="bongcayaoprofile.html">
+                View Profile
+            </a>
         </div>
 
-        <iframe id="subjectFrame" src=""></iframe>
+        <div class="card">
+            <h3>2. Brylle Nicole C. Jucom</h3>
+            <p>Individual Profile Website</p>
+            <a class="profile-link" href="Jucomprofile.html">
+                View Profile
+            </a>
+        </div>
 
-    </section>
+        <div class="card">
+            <h3>3. Silka Gabule</h3>
+            <p>Individual Profile Website</p>
+            <a class="profile-link" href="gabuleprofile.html">
+                View Profile
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>4. Princess Angel R. Encabo</h3>
+            <p>Individual Profile Website</p>
+            <a class="profile-link" href="encaboprofile.html">
+                View Profile
+            </a>
+        </div>
+
+    </div>
 
 </div>
 
@@ -220,36 +220,6 @@ footer {
     <p>GROUP 5 | BSIT - 1A</p>
     <p>© 2026 All Rights Reserved</p>
 </footer>
-
-<script>
-
-function showSubject(file, title) {
-
-    document.getElementById("subject-display").style.display = "block";
-
-    document.getElementById("subject-title").textContent = title;
-
-    document.getElementById("subjectFrame").src = file;
-
-    document.getElementById("subject-display")
-    .scrollIntoView({behavior: "smooth"});
-
-}
-
-function closeSubject() {
-
-    document.getElementById("subject-display").style.display = "none";
-
-    document.getElementById("subjectFrame").src = "";
-
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
-
-}
-
-</script>
 
 </body>
 </html>
