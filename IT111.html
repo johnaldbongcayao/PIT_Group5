@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT111 PIT - Group 5</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background: #071526;
+        color: #fff;
+        font-family: Arial, sans-serif;
+        line-height: 1.55;
+    }
+
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 7%;
+        background: #0b223d;
+        border-bottom: 2px solid #00d9ff;
+    }
+
+    header h1 {
+        color: #00d9ff;
+        font-size: 22px;
+    }
+
+    nav a {
+        margin-left: 18px;
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+   
+ nav a:hover {
+        color: #00d9ff;
+    }
+    .nav-button {
+        display: inline-block;
+        margin-left: 18px;
+        padding: 8px 16px;
+        border: 1px solid #00d9ff;
+        border-radius: 20px;
+        background: #00d9ff;
+        color: #071526;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+    .nav-button:hover {
+        background: transparent;
+        color: #00d9ff;
+    }
+    main {
+        max-width: 1100px;
+        margin: auto;
+        padding: 50px 20px 70px;
+    }
+
+    section {
+        margin-bottom: 45px;
+        scroll-margin-top: 90px;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        color: #00d9ff;
+        font-size: 28px;
+    }
+
+    h3 {
+        margin-bottom: 8px;
+        color: #00d9ff;
+    }
+
+    .intro {
+        min-height: 280px;
+        display: grid;
+        grid-template-columns: 1fr 220px;
+        align-items: center;
+        gap: 30px;
+        padding: 35px 0;
+    }
+
+    .intro p {
+        max-width: 750px;
+        color: #d4e2ef;
+        font-size: 18px;
+    }
+
+    .sdg {
+        width: 210px;
+        height: 210px;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        border: 5px solid #00d9ff;
+        border-radius: 50%;
+        background: #0b223d;
+        box-shadow: 0 0 30px rgba(0, 217, 255, 0.3);
+    }
+
+    .sdg strong {
+        display: block;
+        color: #00d9ff;
+        font-size: 48px;
+        line-height: 1;
+    }
+
+    .table-wrap {
+        overflow-x: auto;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #102b49;
+        margin-bottom: 22px;
+    }
+
+    th,
+    td {
+        border: 1px solid #174d70;
+        padding: 12px 14px;
+        text-align: left;
+        vertical-align: top;
+    }
+
+    th {
+        background: #dcecff;
+        color: #111;
+    }
+
+    td {
+        color: #dceaf5;
+    }
+
+    .purple th {
+        background: #e5d7ff;
+    }
+
+
+    .observation {
+        background: #102b49;
+        border-left: 5px solid #00d9ff;
+        border-radius: 8px;
+        padding: 22px;
+        color: #dceaf5;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .card {
+        background: #102b49;
+        border: 1px solid #174d70;
+        border-radius: 12px;
+        padding: 20px;
+    }
+
+    .card p {
+        color: #c4d6e8;
+    }
+
+    .problem {
+        background: #102b49;
+        border: 1px solid #174d70;
+        border-radius: 12px;
+        padding: 24px;
+    }
+
+    .problem p {
+        margin-bottom: 10px;
+        color: #dceaf5;
+    }
+
+    .references a {
+        color: white;
+    }
+
+    .back-home {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 24px;
+        border-radius: 25px;
+        background: indigo;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+
+    }
+
+    footer {
+        padding: 22px;
+        text-align: center;
+        background: #0b223d;
+        color: white;
+        border-top: 2px solid white;
+    }
+
+    @media (max-width: 768px) {
+        header {
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        nav a {
+            display: inline-block;
+            margin: 5px 12px 5px 0;
+        }
+
+        .intro,
+        .cards {
+            grid-template-columns: 1fr;
+        }
+
+        .sdg {
+            width: 170px;
+            height: 170px;
+        }
+    }
+</style>
+</head>
+<body>
+<header>
+<h1>IT111 PIT - Group 5</h1>
+<nav>
+<a href="#guide">Guide</a><a href="#stakeholders">Stakeholders</a><a href="#empathy">Empathy</a><a href="#idea">IT Idea</a><a href="#reference">Reference</a><a class="nav-button" href="IT112.html">Profiles</a>
+</nav>
+</header>
+<main>
+<section class="intro">
+<div><h2>Course Mismatch in Higher Education</h2><p>Issue-based computing report for SDG 4: Quality Education, observed at USTP Oroquieta Campus.</p></div>
+<div class="sdg"><div><strong>4.7</strong>Quality Education</div></div>
+</section>
+
+<section id="guide">
+<h2>Issue Guide</h2>
+<div class="table-wrap"><table>
+<tr><th>Guide</th><th>Group Response</th></tr>
+<tr><td>Selected SDG</td><td>SDG 4: Quality Education target 4.7</td></tr>
+<tr><td>Setting / Location</td><td>USTP Oroquieta Campus</td></tr>
+<tr><td>Observed Issue</td><td>Some students are struggling in their courses because they are forced to take that program.</td></tr>
+<tr><td>Evidence that the issue exists</td><td>
+According to Dada&zcaron;ynski et al. (2021), some university students experience difficulties finding information online and checking the reliability of different sources.<br><br>
+According to Sarona-Pedro and Villanueva (2025), students who shifted courses experienced academic difficulties, lack of motivation, self-doubt, and discomfort because their original courses did not match their interests and goals.<br><br>
+According to Pagadian et al. (2025), college students experiencing course mismatch faced academic difficulties, stress, confusion, and low motivation because they lacked knowledge and background related to their chosen program.
+</td></tr>
+<tr><td>Who appears to be affected?</td><td>College students and instructor</td></tr>
+<tr><td>Area of computing impact</td><td>People / Organization</td></tr>
+<tr><td>Why is the issue worth understanding?</td><td>It is worth understanding because students need proper guidance, clear learning materials, and support in choosing and continuing their courses.</td></tr>
+</table></div>
+</section>
+
+<section id="stakeholders">
+<h2>Stakeholder Analysis</h2>
+<div class="table-wrap">
+<table>
+<tr><th>What we observed / Heard</th><th>What We Think It Might Mean</th><th>What We Still Need to Verify</th></tr>
+<tr><td>The student struggles to understand coding because she has no prior knowledge of it.</td><td>She may need more guidance and basic lessons in programming.</td><td>Ask what coding topics are difficult for her.</td></tr>
+<tr><td>The student struggles with mathematics.</td><td>She may have difficulty understanding the lessons.</td><td>Which Math topics does she find difficult?</td></tr>
+<tr><td>She feels forced to take the IT program.</td><td>She may lack interest or motivation in the program.</td><td>Ask about her preferred course and reasons for choosing IT.</td></tr>
+<tr><td>She said the instructor's teaching method is difficult for her to understand.</td><td>She may learn better with step-by-step explanation and examples.</td><td>What teaching methods help her understand better?</td></tr>
+</table>
+
+<table>
+<tr><th>Group</th><th>Who are they?</th><th>How are they affected?</th></tr>
+<tr><td>Primary User(s)</td><td>IT student</td><td>She struggles with coding, Mathematics, and adjusting to the program.</td></tr>
+<tr><td>Secondary User(s)</td><td>Instructors</td><td>Their teaching methods affect how students understand the lessons.</td></tr>
+<tr><td>Other stakeholder(s)</td><td>Parents and school administrators</td><td>They may influence students' course choices and support their education.</td></tr>
+</table>
+
+<table class="purple">
+<tr><th>Consideration</th><th>Is This Relevant? How?</th></tr>
+<tr><td>Accessibility</td><td>Yes. Learning materials should be easy to access and understand.</td></tr>
+<tr><td>Inclusion</td><td>Yes. Different learning needs and abilities should be considered.</td></tr>
+<tr><td>Consent</td><td>Yes. Permission should be asked before using interview answers.</td></tr>
+<tr><td>Possible Harm</td><td>Yes. Students should not be judged or embarrassed because of their academic difficulties.</td></tr>
+<tr><td>Environmental Responsibility</td><td>Yes. Digital learning materials should be used responsibly.</td></tr>
+</table>
+</div>
+</section>
+
+<section id="empathy">
+<h2>Empathy Map</h2>
+<div class="cards">
+<article class="card"><h3>SAYS</h3><p>She struggles to understand coding and mathematics. She also feels forced to take the IT program.</p></article>
+<article class="card"><h3>THINKS</h3><p>She may think that learning IT is difficult because she has little background in coding.</p></article>
+<article class="card"><h3>DOES</h3><p>She attends her classes and tries to understand the lessons despite her difficulties.</p></article>
+<article class="card"><h3>FEELS</h3><p>She may feel frustrated, confused, and unmotivated because of her experiences.</p></article>
+<article class="card"><h3>NEEDS</h3><p>She needs clear explanations, more examples, and proper guidance from her instructors.</p></article>
+<article class="card"><h3>PAINS / DIFFICULTIES</h3><p>Lack of coding knowledge, difficulty understanding mathematics, teaching methods that do not match her learning needs, and lack of personal interest in the program.</p></article>
+</div>
+<div class="problem" style="margin-top:22px">
+<h3>Our Problem Statement</h3>
+<p>An IT student who has limited coding and mathematics background struggles to understand course lessons because she was not prepared for the program and the current teaching methods do not match her learning needs.</p>
+</div>
+</section>
+
+<section id="idea">
+<h2>Proposed IT Idea: Interactive IT Learning Hub</h2>
+<div class="observation">
+<p><strong>Short description:</strong> A simple educational website that provides basic coding lessons, mathematics tutorials, examples, and practice activities to help the students understand their courses.</p><br>
+<p><strong>Evidence from sense/empathize that support this idea:</strong> Based on the interview, the student struggles with coding and mathematics and needs clearer explanations and additional learning materials.</p>
+</div>
+<div class="table-wrap" style="margin-top:22px"><table>
+<tr><th>Criterion</th><th>Yes / Partly / No</th><th>Evidence / Explanation</th></tr>
+<tr><td>Relevance</td><td>Yes</td><td>It helps students with their studies.</td></tr>
+<tr><td>User Need</td><td>Yes</td><td>Students need easy access to lessons.</td></tr>
+<tr><td>Usability</td><td>Yes</td><td>It is simple and easy to use.</td></tr>
+<tr><td>Accessibility</td><td>Partly</td><td>It needs an internet connection.</td></tr>
+<tr><td>Inclusivity</td><td>Yes</td><td>All students can use it.</td></tr>
+<tr><td>Ethics</td><td>Yes</td><td>It keeps students' information safe.</td></tr>
+<tr><td>Feasibility</td><td>Yes</td><td>It is possible to create this app or website.</td></tr>
+<tr><td>SDG Contribution</td><td>Yes</td><td>It helps improve the quality of education.</td></tr>
+</table></div>
+</section>
+
+<section id="reference" class="references">
+<h2>Reference:</h2>
+<div class="problem">
+<p>Dada&zcaron;ynski, K., Okan, O., Messer, M., Leung, A. Y. M., Ros&aacute;rio, R., Darlington, E., &amp; Rathmann, K. (2021). Digital health literacy and web-based information-seeking behaviors of university students in Germany during the COVID-19 pandemic: Cross-sectional survey study. <em>Journal of Medical Internet Research, 23</em>(1), e24097. <a href="https://doi.org/10.2196/24097" target="_blank">https://doi.org/10.2196/24097</a></p>
+<p>Sarona-Pedro, D. S., &amp; Villanueva, F. M. (2025). Mixed method study on course shifting among college students. <em>International Journal of Interdisciplinary Viewpoints, 1</em>(3), 249-283. <a href="https://doi.org/10.64612/ijiv.v1i3.20" target="_blank">https://doi.org/10.64612/ijiv.v1i3.20</a></p>
+<p>Amba, J. M., Elle, G. A., Mangalon, G. E., Quiminon, J. J., Gumalam, V. R. P., De Jesus, S. M. R., &amp; Macawili, D. M. G. (2026). Struggles of non-ABM freshmen in college course mismatch. <em>Canadian Journal of Educational and Social Studies, 6</em>(3), 127-151. <a href="https://doi.org/10.53103/cjess.v6i3.514" target="_blank">https://doi.org/10.53103/cjess.v6i3.514</a></p>
+<p>Fouarge, D., &amp; He&szlig;, P. (2023). Preference-choice mismatch and university dropout. <em>Labour Economics, 83</em>, Article 102405. <a href="https://doi.org/10.1016/j.labeco.2023.102405" target="_blank">https://doi.org/10.1016/j.labeco.2023.102405</a></p>
+</div>
+<a class="back-home" href="./index.html">← BACK TO HOME</a>
+</section>
+</main>
+<footer>&copy; 2026 Group 5 | BSIT - 1A</footer>
+</body>
+</html>
