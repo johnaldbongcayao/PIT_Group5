@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT112 Group Website</title>
+
+    <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #f3e5ff;
+    color: #4b0082;
+}
+
+header {
+    background: linear-gradient(135deg, #4b0082, #8000cc, #b266ff);
+    color: #ffffff;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #eedbff;
+    letter-spacing: 2px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 45px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.container h2 {
+    color: #6a0dad;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #9966cc;
+    margin-bottom: 30px;
+}
+
+.members {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 30px 20px;
+    border-radius: 18px;
+    border: 2px solid #d9b3ff;
+    box-shadow: 0 5px 15px rgba(106, 13, 173, 0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(106, 13, 173, 0.25);
+}
+
+.number {
+    width: 45px;
+    height: 45px;
+    background: #e6ccff;
+    color: #6a0dad;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 18px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.card h3 {
+    color: #6a0dad;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #9966cc;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.card a {
+    display: inline-block;
+    background: #8000cc;
+    color: white;
+    text-decoration: none;
+    padding: 11px 23px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    background: #4b0082;
+}
+
+.back-home {
+    display: inline-block;
+    background: linear-gradient(135deg, #6a0dad, #a64dff);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 12px rgba(106, 13, 173, 0.25);
+    transition: all 0.3s ease;
+}
+
+.back-home:hover {
+    background: linear-gradient(135deg, #4b0082, #8000cc);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(106, 13, 173, 0.35);
+}
+
+.back-home:active {
+    transform: scale(0.96);
+}
+
+footer {
+    background: linear-gradient(135deg, #4b0082, #8000cc);
+    color: #f3e5ff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+}
+
+
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>IT 112 - COMPUTER PROGRAMMING 1</h1>
+        <p>GROUP 5 | Individual Profile Websites</p>
+    </header>
+
+    <div class="container">
+        <h2>Meet Our Group Members</h2>
+
+        <div class="members">
+
+            <div class="card">
+                <img src="bongcayao.jpg" alt="Johnald Bongcayao" width="150">   
+                <h3>1. Johnald M. Bongcayao</h3>
+                <p>Individual Profile Website</p>
+                <a href="bongcayaoprofile.html">View Profile</a>
+            </div>
+
+            <div class="card">
+                <img src="jucom.jpg" alt="Brylle Jucom" width="150">
+                <h3>2. Brylle Nicole C. Jucom</h3>
+                <p>Individual Profile Website</p>
+                <a href="Jucomprofile.html">View Profile</a>
+            </div>
+
+            <div class="card">
+                <img src="gabule.jpg" alt="Silka Gabule" width="150">
+                <h3>3. Silka Gabule</h3>
+                <p>Individual Profile Website</p>
+                <a href="gabuleprofile.html">View Profile</a>
+            </div>
+
+            <div class="card">
+                <img src="encabo.jpg" alt="Princess Encabo" width="150">
+                <h3>4. Princess Angel R. Encabo</h3>
+                <p>Individual Profile Website</p>
+                <a href="encaboprofile.html">View Profile</a>
+            </div>
+
+        </div>
+    </div>
+    <a class="back-home" href="./index.html">← BACK TO HOME</a>
+    <footer>
+        <p>© 2026 Group 5 | IT112 Computer Programming 1</p>
+    </footer>
+
+</body>
+</html>
